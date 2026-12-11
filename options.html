@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><title>推し跳歌 設定</title>
+<style>
+body{font-family:"Noto Sans TC",Arial,sans-serif;max-width:720px;margin:24px auto;padding:0 16px;color:#222}
+h1{color:#9b5de5;font-size:22px} textarea{width:100%;height:160px;font-family:monospace;font-size:13px}
+button{background:#9b5de5;color:#fff;border:0;border-radius:6px;padding:6px 14px;cursor:pointer;margin-right:8px}
+.hint{color:#666;font-size:13px} #msg{margin-top:10px;font-size:13px;white-space:pre-wrap}
+</style></head><body>
+<h1>推し跳歌 設定 / Settings</h1>
+<p class="hint">歌單來源：每行一個，格式是「名稱 | 資料夾網址」。網址指向歌單網站的 <code>data/</code> 資料夾（裡面有 songs.json、highlights.json）。之後做了 Nene 版歌單，就在這裡加一行。<br>
+One source per line: <code>name | URL of the songlist data/ folder</code>.</p>
+<textarea id="src"></textarea>
+<p><button id="save">儲存 Save</button><button id="refresh">立刻重新抓資料 Refresh now</button></p>
+<p class="hint">資料每 6 小時自動更新一次。歌單網站裡沒有的影片，會改讀說明欄或留言裡的時間軸。</p>
+<div id="msg"></div>
+<script src="options.js"></script>
+</body></html>

@@ -1,0 +1,32 @@
+.oss-panel {
+  --oss-accent: #9b5de5;
+  background: var(--yt-spec-base-background, #fff);
+  color: var(--yt-spec-text-primary, #0f0f0f);
+  border: 1px solid var(--yt-spec-10-percent-layer, #ddd);
+  border-radius: 12px;
+  margin-bottom: 12px;
+  font-family: Roboto, "Noto Sans TC", Arial, sans-serif;
+  font-size: 13px;
+  overflow: hidden;
+}
+.oss-floating {
+  position: fixed; right: 16px; bottom: 16px; width: 340px; z-index: 2500;
+  box-shadow: 0 4px 16px rgba(0,0,0,.3);
+}
+.oss-head { display: flex; align-items: center; justify-content: space-between; padding: 8px 10px; background: var(--oss-accent); color: #fff; }
+.oss-title { font-weight: 600; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.oss-btns { display: flex; gap: 4px; flex-shrink: 0; }
+.oss-btn { background: rgba(255,255,255,.2); color: #fff; border: 0; border-radius: 6px; padding: 3px 8px; cursor: pointer; font-size: 13px; }
+.oss-btn:hover { background: rgba(255,255,255,.35); }
+.oss-tabs { display: flex; gap: 6px; padding: 8px 10px 0; }
+.oss-tab { background: transparent; border: 1px solid var(--yt-spec-10-percent-layer, #ccc); color: inherit; border-radius: 999px; padding: 2px 10px; cursor: pointer; font-size: 12px; }
+.oss-tab.oss-on { background: var(--oss-accent); border-color: var(--oss-accent); color: #fff; }
+.oss-search { margin: 8px 10px; width: calc(100% - 20px); box-sizing: border-box; padding: 5px 8px; border-radius: 6px; border: 1px solid var(--yt-spec-10-percent-layer, #ccc); background: transparent; color: inherit; font-size: 13px; }
+.oss-list { max-height: 360px; overflow-y: auto; padding: 0 4px 6px; }
+.oss-row { display: flex; gap: 8px; padding: 5px 6px; border-radius: 6px; cursor: pointer; align-items: baseline; }
+.oss-row:hover { background: var(--yt-spec-badge-chip-background, rgba(0,0,0,.06)); }
+.oss-row.oss-on { background: color-mix(in srgb, var(--oss-accent) 22%, transparent); font-weight: 600; }
+.oss-time { color: var(--oss-accent); font-variant-numeric: tabular-nums; flex-shrink: 0; min-width: 52px; }
+.oss-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.oss-artist { color: var(--yt-spec-text-secondary, #606060); font-weight: 400; }
+.oss-collapsed .oss-tabs, .oss-collapsed .oss-search, .oss-collapsed .oss-list { display: none; }
