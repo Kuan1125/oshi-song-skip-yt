@@ -1,26 +1,30 @@
-# 推し跳歌 Oshi Song Skip
+# Oshi Song Skip YT（推し跳歌）
 
-在 YouTube 影片右邊顯示歌單，點一下就跳到那首歌。
+**English** | [繁體中文](README.zh-TW.md)
 
-## 安裝（Chrome / Edge）
-1. 打開 `chrome://extensions`（Edge 是 `edge://extensions`）。
-2. 打開右上角的「開發人員模式」。
-3. 按「載入未封裝項目」，選這個 `oshi-song-skip` 資料夾。
-4. 打開任何一場 U00 的歌枠，右邊就會出現紫色的「歌單」面板。
+An unofficial, fan-made Chrome extension that shows a song list next to YouTube karaoke streams. Click a song to jump straight to it.
 
-## 功能
-- 幽李鈴的影片：讀 uririn-songlist 在 GitHub 上的 `data/songs.json` 和 `data/highlights.json`，分「歌曲」「精華」兩頁。
-- 其他影片（Nene、小忍者…）：讀說明欄的時間軸；留言載入後，如果有更完整的時間軸留言，會自動改用留言的。
-- 正在播的那首會亮起來，點一下就跳過去；可以搜尋歌名。
-- ⏮ ⏭ 按鈕，或快捷鍵 Alt+Shift+← / Alt+Shift+→（可以在 `chrome://extensions/shortcuts` 改）。
-- ▾ 收起面板，下次打開會記住。
+## Install (Chrome / Edge)
+1. Open `chrome://extensions` (`edge://extensions` on Edge).
+2. Turn on **Developer mode** (top right).
+3. Click **Load unpacked** and choose this `oshi-song-skip-yt` folder.
+4. Open any 幽李鈴 Uririn karaoke stream. A purple song list panel appears on the right.
 
-## 設定
-在 `chrome://extensions` 找到這個外掛 →「詳細資料」→「擴充功能選項」。
-可以加更多歌單來源（例如之後的 Nene 版），每行一個：`名稱 | data 資料夾網址`。
-資料每 6 小時更新一次，也可以按「立刻重新抓資料」。
+## Features
+- Uririn's videos: reads `data/songs.json` and `data/highlights.json` from [uririn-songlist](https://github.com/Kuan1125/uririn-songlist) on GitHub, split into **Songs** and **Highlights** tabs.
+- Other videos (Nene, Iroha, …): reads timestamps from the video description. Once comments load, it switches to a timestamp comment if that one is more complete.
+- The current song is highlighted; click any row to jump. Search by song name.
+- ⏮ ⏭ buttons, or shortcuts Alt+Shift+← / Alt+Shift+→ (change them at `chrome://extensions/shortcuts`).
+- ▾ collapses the panel; the choice is remembered.
 
-## 注意
-- 歌單網站 push 到 GitHub 之後，外掛才看得到新資料。
-- 歌單只有開始時間，所以還不能自動跳過雜談。
-# oshi-song-skip-yt
+## Settings
+In `chrome://extensions`, open this extension's **Details** → **Extension options**.
+Add more songlist sources (for example a future Nene version), one per line: `name | URL of the data/ folder`.
+Data refreshes every 6 hours, or press **Refresh now**.
+
+## Notes
+- New songs show up after the songlist site is pushed to GitHub.
+- The song list only has start times, so automatic "skip the talking" isn't supported yet.
+
+## License
+MIT, see [LICENSE](LICENSE).
