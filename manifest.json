@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "推し跳歌 Oshi Song Skip YT",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "在 YouTube 歌枠旁邊顯示歌單，點一下就跳到那首歌。Song list & jump panel for YouTube karaoke streams.",
   "permissions": ["storage"],
   "host_permissions": ["https://raw.githubusercontent.com/*", "https://*.github.io/*"],

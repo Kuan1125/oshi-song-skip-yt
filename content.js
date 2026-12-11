@@ -119,7 +119,8 @@
     if (!panel) return;
     const total = state.songs.length + state.highlights.length;
     panel.style.display = total ? "" : "none";
-    titleEl.textContent = `♪ ${state.fromList ? "歌單" : "時間軸"}` + (state.sourceLabel ? ` · ${state.sourceLabel}` : "");
+    const kind = !state.fromList ? "時間軸" : state.songs.length ? "歌單" : "精華";
+    titleEl.textContent = `${state.songs.length && state.fromList ? "♪" : "⏱"} ${kind}` + (state.sourceLabel ? ` · ${state.sourceLabel}` : "");
     tabsEl.replaceChildren();
     const tabs = [["songs", state.fromList ? "歌曲" : "時間軸", state.songs.length], ["highlights", "精華", state.highlights.length]];
     if (!state.songs.length && state.highlights.length) state.tab = "highlights";
